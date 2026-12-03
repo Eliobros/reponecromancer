@@ -1,0 +1,309 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Instalar dependências e configurar testes": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280865775
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280870976
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280957296
+      }
+    ],
+    "1.2 Criar `src/lib/errors.ts` e tipos de domínio": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280865889
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280960094
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280991638
+      }
+    ],
+    "2.1 Criar `src/lib/url-parser.ts` com `parseRepoUrl`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866116
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280994598
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281063971
+      }
+    ],
+    "3.1 Criar `src/lib/github-client.ts` com `fetchOpenIssues`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866200
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280995393
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281064537
+      }
+    ],
+    "4.1 Criar `src/lib/monster-validation.ts` com `validateMonster`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866269
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280996199
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281064937
+      }
+    ],
+    "5.1 Criar `src/lib/gemini-client.ts` com `generateMonsters`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866378
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280996984
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281063663
+      }
+    ],
+    "6.1 Criar `src/app/api/summon/route.ts`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866498
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281116662
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281184781
+      }
+    ],
+    "7. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866562
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281334637
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281608267
+      }
+    ],
+    "8.1 Criar `src/components/themed-error.tsx`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866623
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280997369
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281063415
+      }
+    ],
+    "8.2 Criar `src/hooks/use-narrator.ts`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866701
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281071226
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281110495
+      }
+    ],
+    "8.3 Criar `src/components/monster-card.tsx` e o utilitário `src/lib/hp.ts`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866766
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281117159
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281184532
+      }
+    ],
+    "8.4 Criar `src/components/bestiary.tsx`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866838
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281190121
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281244101
+      }
+    ],
+    "8.5 Criar `src/components/summon-form.tsx`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866902
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281190685
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281243801
+      }
+    ],
+    "8.6 Criar `src/components/summon-screen.tsx` e ligar em `src/app/page.tsx`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280866967
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281246825
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281330088
+      }
+    ],
+    "9. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280867032
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281611142
+      },
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281660039
+      }
+    ],
+    "1. Preparar infraestrutura e tipos compartilhados": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796280991826
+      }
+    ],
+    "5. Implementar o Gemini_Client": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281063729
+      }
+    ],
+    "2. Implementar o URL_Parser": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281064099
+      }
+    ],
+    "3. Implementar o GitHub_Client": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281064607
+      }
+    ],
+    "4. Implementar a validação de Monsters": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281065034
+      }
+    ],
+    "6. Implementar o Route Handler `POST /api/summon`": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281184853
+      }
+    ],
+    "8. Implementar a interface do usuário": [
+      {
+        "executionId": "d79ef0da-256e-4c1b-838a-4c7c66da8d18",
+        "chatSessionId": "sess_f6f4e33b-d293-4bd1-b99b-c7682f56926a",
+        "timestamp": 1796281330284
+      }
+    ]
+  }
+}
