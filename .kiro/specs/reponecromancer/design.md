@@ -207,7 +207,7 @@ export function validateMonster(draft: unknown, issueUrl: string): Monster
 #### `src/components/summon-screen.tsx` (orquestrador client)
 - Estado: `status: "idle" | "loading" | "success" | "error"`, `monsters: Monster[]`, `errorCode: ErrorCode | null`, `lastRepoUrl: string`.
 - Expõe `handleSummon(repoUrl: string)`: valida não-vazio no cliente (Requirement 1.6), limpa erro anterior em até 100ms antes de iniciar o `loading` (Requirement 7.10), faz `fetch("/api/summon", { method: "POST", body: JSON.stringify({ repoUrl: repoUrl.trim() }), signal: AbortSignal.timeout(90000) })`.
-- Em sucesso: atualiza `monsters` e `status = "success"`; em erro de resposta (JSON com `code`) ou erro de rede/timeout: mantém `monsters` anteriores (Requirement 5.9), define `errorCode` e `status = "error"`, preserva `lastRepoUrl` para o botão "Try Again".
+- Em sucesso: atualiza `monsters` e `status = "success"`; em erro de resposta (JSON com `code`) ou erro de rede/timeout: limpa `monsters` (`[]`) para não misturar resultados (Requirement 5.9), define `errorCode` e `status = "error"`, preserva `lastRepoUrl` para o botão "Try Again".
 - Renderiza `Summon_Form`, `Themed_Error` (quando houver) e `Bestiary`.
 
 #### `src/components/summon-form.tsx` (Summon_Form)
@@ -401,9 +401,9 @@ interface SummonErrorResponse { code: ErrorCode }
 
 **Validates: Requirements 5.4**
 
-### Property 15: Substituição ou preservação do Bestiary após nova invocação
+### Property 15: Substituição ou limpeza do Bestiary após nova invocação
 
-*For any* lista anterior de 0 a 5 `Monster` exibida no Bestiary e *for any* nova lista de 0 a 5 `Monster`: se a nova invocação é bem-sucedida, os cards exibidos após a resposta devem corresponder exatamente à nova lista (nenhum card da lista anterior permanece); se a nova invocação falha, os cards exibidos devem permanecer idênticos à lista anterior.
+*For any* lista anterior de 0 a 5 `Monster` exibida no Bestiary e *for any* nova lista de 0 a 5 `Monster`: se a nova invocação é bem-sucedida, os cards exibidos após a resposta devem corresponder exatamente à nova lista (nenhum card da lista anterior permanece); se a nova invocação falha ou retorna `NO_OPEN_ISSUES`, nenhum card da lista anterior deve permanecer.
 
 **Validates: Requirements 5.8, 5.9**
 

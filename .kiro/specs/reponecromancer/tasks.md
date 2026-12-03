@@ -167,7 +167,7 @@ Implementação incremental em TypeScript sobre o projeto Next.js existente (`sr
   - [x] 8.6 Criar `src/components/summon-screen.tsx` e ligar em `src/app/page.tsx`
     - Estado `status`, `monsters`, `errorCode` e `lastRepoUrl`
     - `handleSummon`: remover o erro anterior em até 100 ms, chamar `cancelAllNarration()`, enviar `POST /api/summon` com `repoUrl` sem espaços nas pontas e timeout de 90 s
-    - Sucesso com `monsters` não vazio substitui os cards. Sucesso com `NO_OPEN_ISSUES` ou erro mantém os cards anteriores e mostra no máximo um Themed_Error. "Try Again" reenvia `lastRepoUrl` e a URL permanece no input
+    - Sucesso com `monsters` não vazio substitui os cards. Sucesso com `NO_OPEN_ISSUES` ou erro limpa os cards anteriores (`monsters = []`) e mostra no máximo um Themed_Error. "Try Again" reenvia `lastRepoUrl` e a URL permanece no input
     - Aplicar estilo global sombrio (fundo `#0a0a0f`) em `globals.css` e `layout.tsx`, e atualizar `page.tsx` para renderizar `<SummonScreen />`
     - _Requirements: 1.2, 1.7, 5.1, 5.2, 5.8, 5.9, 6.9, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.9, 7.10_
 
@@ -208,8 +208,8 @@ Implementação incremental em TypeScript sobre o projeto Next.js existente (`sr
     - **Validates: Requirements 1.6**
     - _Requirements: 1.1, 1.3, 1.4, 1.5_
 
-  - [ ]* 8.14 Escrever teste de propriedade para substituição ou preservação do Bestiary
-    - **Property 15: Substituição ou preservação do Bestiary após nova invocação**
+  - [ ]* 8.14 Escrever teste de propriedade para substituição ou limpeza do Bestiary
+    - **Property 15: Substituição ou limpeza do Bestiary após nova invocação**
     - Arquivo: `src/components/__tests__/summon-screen.p15.test.tsx`
     - **Validates: Requirements 5.8, 5.9**
 

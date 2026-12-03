@@ -68,7 +68,8 @@ export function SummonScreen() {
         return;
       }
 
-      // Falha ou NO_OPEN_ISSUES: mantém os monstros anteriores (Req 5.9).
+      // Falha ou NO_OPEN_ISSUES: limpa os monstros anteriores para não misturar resultados (Req 5.9).
+      setMonsters([]);
       const code =
         res.ok && list && list.length === 0
           ? "NO_OPEN_ISSUES"
@@ -79,6 +80,7 @@ export function SummonScreen() {
       setStatus("error");
     } catch {
       if (id !== requestId.current) return;
+      setMonsters([]);
       setErrorCode("NETWORK_ERROR");
       setStatus("error");
     } finally {
@@ -100,6 +102,8 @@ export function SummonScreen() {
   }, []);
 
   const handleEmpty = useCallback(() => {
+    cancelAllNarration();
+    setMonsters([]);
     setErrorCode("EMPTY_URL");
   }, []);
 

@@ -107,7 +107,7 @@ Stack: Next.js (App Router), TypeScript, Tailwind CSS, Lucide Icons, GitHub REST
 6. THE HP_Bar SHALL preencher uma porcentagem da largura total da barra igual a `hp / 1000 × 100`, limitada ao intervalo de 0% a 100%.
 7. THE Monster_Card SHALL diferenciar cada um dos três valores de ThreatLevel por uma cor distinta e por um ícone distinto da biblioteca Lucide Icons, exibindo ambos junto ao valor de `threatLevel`.
 8. WHEN uma nova invocação é concluída com sucesso, THE Bestiary SHALL remover todos os Monster_Cards anteriores e renderizar somente os Monster_Cards da nova resposta.
-9. IF uma nova invocação falhar, THEN THE Bestiary SHALL manter exibidos os Monster_Cards anteriores sem alteração.
+9. IF uma nova invocação falhar, retornar `NO_OPEN_ISSUES` ou for bloqueada por URL vazia, THEN THE Bestiary SHALL remover todos os Monster_Cards anteriores, para não misturar resultados de invocações diferentes.
 10. THE Bestiary SHALL exibir todo o conteúdo sem rolagem horizontal e com texto de no mínimo 14px em larguras de viewport de 360px a 1920px.
 
 ### Requirement 6: Narração Necromântica
